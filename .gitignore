@@ -12,6 +12,6 @@ Data/
 *.csv
 *.jsonl
 
-Optional: Keep the Data folder but ignore contents
+#Optional: Keep the Data folder but ignore contents
 Data/*
 !Data/.gitkeep
